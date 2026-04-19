@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Server — 화면 수신</title>
+  <style>
+    body { font-family: sans-serif; padding: 1rem; max-width: 720px; margin: 0 auto; }
+    video { width: 100%; background: #000; border-radius: 8px; }
+    #status { margin-top: .8rem; color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>Server — 화면 수신</h1>
+  <video id="remote" autoplay playsinline muted></video>
+  <div id="status">시그널링 연결 중…</div>
+  <script src="/server.js"></script>
+</body>
+</html>

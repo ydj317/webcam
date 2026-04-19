@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Webcam P2P</title>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; max-width: 600px; margin: 0 auto; }
+    h1 { margin-bottom: 1rem; }
+    a { display: block; padding: 1rem; margin: .5rem 0; background: #f3f3f3;
+        border-radius: 8px; text-decoration: none; color: #222; }
+    a:hover { background: #e9e9e9; }
+    code { background: #eee; padding: .1rem .3rem; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>Webcam P2P (STUN)</h1>
+  <p>아래 두 페이지를 각각 다른 창/기기에서 여세요.</p>
+  <a href="/client.html">📷 Client — 카메라 송출</a>
+  <a href="/server.html">🖥️ Server — 화면 수신</a>
+  <p style="margin-top:2rem;color:#666;font-size:.9rem">
+    STUN: <code>stun:stun.qq.com:3478</code> (실패 시 <code>stun:stun.l.google.com:19302</code>)<br>
+    다른 네트워크/대칭 NAT 환경에서는 TURN 서버가 추가로 필요할 수 있습니다.
+  </p>
+</body>
+</html>

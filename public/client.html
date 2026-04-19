@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Client — 카메라 송출</title>
+  <style>
+    body { font-family: sans-serif; padding: 1rem; max-width: 720px; margin: 0 auto; }
+    video { width: 100%; background: #000; border-radius: 8px; }
+    button { padding: .7rem 1.2rem; font-size: 1rem; margin-right: .5rem; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    #status { margin-top: .8rem; color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>Client — 카메라 송출</h1>
+  <video id="preview" autoplay playsinline muted></video>
+  <div style="margin-top:1rem">
+    <button id="start">카메라 켜기</button>
+    <button id="stop" disabled>중지</button>
+  </div>
+  <div id="status">대기 중…</div>
+  <script src="/client.js"></script>
+</body>
+</html>
